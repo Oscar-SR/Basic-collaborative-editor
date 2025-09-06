@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Editor Colaborativo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Editor Colaborativo</h1>
+        <div class="connection-panel">
+            <input type="text" id="ipInput" placeholder="Introduce la IP del servidor">
+            <button id="connectBtn">Conectar</button>
+            <div id="loader"></div>
+        </div>
+        <div id="mensaje-error" style="color: red;"></div>
+        <div class="editor-wrapper">
+            <textarea id="editor"></textarea>
+        </div>
+        <button id="disconnectBtn" style="display: none;">Desconectar</button>
+    </div>
+
+    <script src="editor.js"></script>
+</body>
+</html>
