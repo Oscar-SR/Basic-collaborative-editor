@@ -1,6 +1,6 @@
 # Collaborative editor
 
-This project consists of a collaborative editor similar to Google Docs. It uses the operational transformation technique and is built with FastAPI on the server side to handle HTTP communication
+This project consists of a collaborative editor similar to Google Docs, but with basic functionality. It was implemented using FastAPI and WebSockets to handle communication between the client and the server. It uses the approach of operational transformation, a technique to ensure consistency in shared data.
 
 ---
 
